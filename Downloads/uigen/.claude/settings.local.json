@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(start http://localhost:3000)",
+      "Bash(curl -s http://localhost:3000 -o /dev/null -w \"%{http_code}\")",
+      "Bash(curl -s -X POST http://localhost:3000/api/chat -H \"Content-Type: application/json\" -d '{:*)",
+      "Bash(winget install --id GitHub.cli --silent)"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\rizky\\Downloads\\uigen"
+    ]
+  }
+}
